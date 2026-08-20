@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap");
 
 * {
   box-sizing: border-box;
@@ -66,13 +66,13 @@ button {
 }
 
 .opening-content h1 {
-  font-family: "Playfair Display", serif;
-  font-size: 55px;
+  font-size: 42px;
+  line-height: 1.4;
   margin-bottom: 20px;
 }
 
 .opening-content h1 span {
-  font-size: 30px;
+  font-size: 26px;
 }
 
 .date {
@@ -84,6 +84,7 @@ button {
   background: transparent;
   color: #f7d98b;
   border: 1px solid #f7d98b;
+  border-radius: 30px;
   padding: 15px 30px;
   font-size: 17px;
   cursor: pointer;
@@ -124,7 +125,7 @@ button {
       rgba(65, 5, 12, 0.55),
       rgba(65, 5, 12, 0.75)
     ),
-    url("/images/couple1.jpg");
+    url("/images/couple2.jpg");
   background-size: cover;
   background-position: center;
 }
@@ -147,8 +148,8 @@ button {
 }
 
 .hero h1 {
-  font-family: "Playfair Display", serif;
-  font-size: 65px;
+  font-size: 48px;
+  line-height: 1.4;
 }
 
 .hero h1 span {
@@ -200,6 +201,17 @@ button {
   margin-bottom: 25px;
 }
 
+.invitation-letter {
+  max-width: 700px;
+  margin: 10px auto 40px;
+  background: #fffdf6;
+  border: 1px solid #d9b66d;
+  outline: 1px solid #d9b66d;
+  outline-offset: 10px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.1);
+  padding: 55px 45px;
+}
+
 .invitation-text {
   max-width: 800px;
   margin: 15px auto;
@@ -207,10 +219,56 @@ button {
   font-size: 18px;
 }
 
+.invite-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  font-size: 34px;
+  color: #8f1d2c;
+  margin-bottom: 20px;
+}
+
+.bloom {
+  font-size: 24px;
+}
+
 .couple-names {
   font-size: 32px;
   color: #8f1d2c;
   margin: 20px 0;
+}
+
+.invite-signature {
+  margin-top: 35px;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.invite-signature strong {
+  display: block;
+  font-size: 24px;
+  color: #8f1d2c;
+  margin-top: 6px;
+}
+
+.invite-note {
+  margin-top: 25px;
+  font-size: 15px;
+  font-style: italic;
+  color: #a52b3c;
+}
+
+.divider-flower {
+  font-size: 26px;
+  color: #a52b3c;
+  margin-bottom: 15px;
+}
+
+.divider-flower-light {
+  font-size: 26px;
+  color: #d9b66d;
+  margin-bottom: 15px;
 }
 
 /* COUNTDOWN */
@@ -238,6 +296,7 @@ button {
   min-width: 110px;
   padding: 20px;
   border: 1px solid #d9b66d;
+  border-radius: 6px;
 }
 
 .countdown strong {
@@ -256,10 +315,10 @@ button {
 }
 
 .events-grid {
-  max-width: 1200px;
+  max-width: 400px;
   margin: 50px auto 0;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: 1fr;
   gap: 25px;
 }
 
@@ -268,10 +327,12 @@ button {
   padding: 40px 25px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
   border-top: 4px solid #a52b3c;
+  border-radius: 6px;
+  transition: transform 0.3s ease;
 }
 
-.main-event {
-  transform: translateY(-15px);
+.event-card:hover {
+  transform: translateY(-6px);
 }
 
 .event-icon {
@@ -295,17 +356,24 @@ button {
 /* GALLERY */
 
 .gallery {
-  max-width: 1200px;
+  max-width: 900px;
   margin: 50px auto 0;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
 }
 
 .gallery img {
   width: 100%;
-  height: 400px;
+  height: 450px;
   object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  transition: transform 0.4s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.03);
 }
 
 /* LOCATION */
@@ -314,7 +382,17 @@ button {
   background: #f6eee6;
 }
 
-.location-section > svg {
+.location-card {
+  max-width: 500px;
+  margin: 0 auto;
+  background: white;
+  border-top: 4px solid #a52b3c;
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  padding: 50px 30px;
+}
+
+.location-card > svg {
   color: #a52b3c;
   margin-bottom: 20px;
 }
@@ -335,7 +413,13 @@ button {
   background: #8f1d2c;
   color: white;
   padding: 15px 25px;
+  border-radius: 30px;
   text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.map-button:hover {
+  background: #a52b3c;
 }
 
 /* FOOTER */
@@ -352,8 +436,8 @@ footer svg {
 }
 
 footer h2 {
-  font-family: "Playfair Display", serif;
-  font-size: 32px;
+  font-size: 28px;
+  line-height: 1.5;
 }
 
 footer p {
@@ -372,11 +456,11 @@ footer p {
   }
 
   .opening-content h1 {
-    font-size: 38px;
+    font-size: 30px;
   }
 
   .hero h1 {
-    font-size: 40px;
+    font-size: 32px;
   }
 
   .hero h3 {
@@ -397,12 +481,22 @@ footer p {
     font-size: 30px;
   }
 
-  .events-grid {
-    grid-template-columns: 1fr;
+  .invite-heading {
+    font-size: 26px;
+    gap: 10px;
   }
 
-  .main-event {
-    transform: none;
+  .invitation-letter {
+    outline-offset: 6px;
+    padding: 35px 22px;
+  }
+
+  .location-card {
+    padding: 35px 20px;
+  }
+
+  .events-grid {
+    grid-template-columns: 1fr;
   }
 
   .gallery {
