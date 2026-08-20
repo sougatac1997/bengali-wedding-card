@@ -25,7 +25,7 @@ export default function Home() {
   const audioRef = useRef<HTMLAudioElement>(null);
 
   // WEDDING DATE
-  const weddingDate = new Date("2027-03-01T00:00:00").getTime();
+  const weddingDate = new Date("2027-03-01T20:00:00").getTime();
 
   // COUNTDOWN
   useEffect(() => {
@@ -161,9 +161,9 @@ export default function Home() {
             </h2>
 
             <h1>
-              Sougata{" "}
+              সৌগত চ্যাটার্জী{" "}
               <span>❤️</span>{" "}
-              Anushree
+              অনুশ্রী মুখার্জী
             </h1>
 
             <p className="date">
@@ -203,14 +203,18 @@ export default function Home() {
                   ॥ শ্রী শ্রী গণেশায় নমঃ ॥
                 </p>
 
+                <p className="divider-flower-light">
+                  ✿
+                </p>
+
                 <h3>
                   শুভ বিবাহ
                 </h3>
 
                 <h1>
-                  Sougata{" "}
+                  সৌগত চ্যাটার্জী{" "}
                   <span>❤️</span>{" "}
-                  Anushree
+                  অনুশ্রী মুখার্জী
                 </h1>
 
                 <p className="hero-date">
@@ -246,51 +250,63 @@ export default function Home() {
               }}
             >
               <p className="small-title">
-                সাদর নিমন্ত্রণ
+                সস্নেহ আমন্ত্রণ
               </p>
 
-              <h2>
-                আমাদের নতুন জীবনের শুরু
+              <h2 className="invite-heading">
+                <span className="bloom">🌸</span>
+                শুভ বিবাহ
+                <span className="bloom">🌸</span>
               </h2>
 
-              <Heart className="heart-icon" />
+              <Heart className="heart-icon" fill="currentColor" size={18} />
 
-              <p className="invitation-text">
-                মহান ঈশ্বরের অশেষ কৃপায় এবং
-                আপনাদের সকলের আশীর্বাদে আমাদের
-                জীবনের এক নতুন অধ্যায়ের শুভ সূচনা
-                হতে চলেছে।
-              </p>
+              <div className="invitation-letter">
+                <p className="invitation-text">
+                  পরম আনন্দের সঙ্গে জানাই যে, আমাদের
+                  জীবনের এক শুভ ও স্মরণীয় দিনে
+                </p>
 
-              <p className="invitation-text">
-                আমাদের
-              </p>
+                <h3 className="couple-names">
+                  সৌগত চ্যাটার্জী ❤️ অনুশ্রী মুখার্জী
+                </h3>
 
-              <h3 className="couple-names">
-                Sougata ❤️ Anushree
-              </h3>
+                <p className="invitation-text">
+                  বিবাহবন্ধনে আবদ্ধ হতে চলেছি। এই
+                  শুভক্ষণে তোমার উপস্থিতি ও আন্তরিক
+                  আশীর্বাদ আমাদের জন্য অমূল্য হয়ে থাকবে।
+                </p>
 
-              <p className="invitation-text">
-                -এর শুভ পরিণয় উপলক্ষে আপনাকে
-                সপরিবারে সাদর আমন্ত্রণ জানাচ্ছি।
-              </p>
+                <p className="invitation-text">
+                  শুভ বিবাহের তারিখ ১ মার্চ, ২০২৭,
+                  স্থান হামিরহাটি, সোনামুখী, বাঁকুড়া।
+                </p>
 
-              <p className="invitation-text">
-                আপনাদের স্নেহ, ভালোবাসা,
-                উপস্থিতি ও আশীর্বাদ আমাদের
-                এই আনন্দকে পূর্ণতা দেবে।
-              </p>
+                <p className="invitation-text">
+                  সকল ব্যস্ততার মাঝে সময় করে আমাদের
+                  এই শুভ অনুষ্ঠানে উপস্থিত থেকে
+                  নবদম্পতিকে আশীর্বাদ করো।
+                </p>
 
-              <p className="invitation-text">
-                তাই আমাদের জীবনের এই বিশেষ দিনে
-                আপনাদের সপরিবার উপস্থিতি
-                একান্তভাবে কামনা করছি।
+                <p className="invite-signature">
+                  সস্নেহে,
+                  <strong>সৌগত চ্যাটার্জী ও অনুশ্রী মুখার্জী</strong>
+                </p>
+              </div>
+
+              <p className="invite-note">
+                🌿 আপনজনের উপস্থিতিতেই পূর্ণতা পায়
+                আনন্দের এই আয়োজন।
               </p>
             </motion.div>
           </section>
 
           {/* COUNTDOWN SECTION */}
           <section className="countdown-section">
+            <p className="divider-flower-light">
+              ✿
+            </p>
+
             <h2>
               আমাদের শুভ দিনের আর মাত্র
             </h2>
@@ -340,41 +356,15 @@ export default function Home() {
 
           {/* EVENTS SECTION */}
           <section className="events-section">
+            <p className="divider-flower">
+              ✿
+            </p>
+
             <p className="small-title">
               অনুষ্ঠানসমূহ
             </p>
 
-            <h2>
-              আমাদের বিশেষ দিনগুলি
-            </h2>
-
             <div className="events-grid">
-
-              {/* GAYE HOLUD */}
-              <div className="event-card">
-                <div className="event-icon">
-                  🌼
-                </div>
-
-                <h3>
-                  গায়ে হলুদ
-                </h3>
-
-                <p>
-                  <CalendarDays size={17} />
-                  তারিখ শীঘ্রই জানানো হবে
-                </p>
-
-                <p>
-                  <Clock size={17} />
-                  সময় শীঘ্রই জানানো হবে
-                </p>
-
-                <p>
-                  <MapPin size={17} />
-                  অনুষ্ঠানের স্থান
-                </p>
-              </div>
 
               {/* WEDDING */}
               <div className="event-card main-event">
@@ -393,38 +383,12 @@ export default function Home() {
 
                 <p>
                   <Clock size={17} />
-                  সময় শীঘ্রই জানানো হবে
+                  রাত্রি ৮টা
                 </p>
 
                 <p>
                   <MapPin size={17} />
-                  বিবাহের স্থান
-                </p>
-              </div>
-
-              {/* BOU BHAT */}
-              <div className="event-card">
-                <div className="event-icon">
-                  ✨
-                </div>
-
-                <h3>
-                  বৌভাত
-                </h3>
-
-                <p>
-                  <CalendarDays size={17} />
-                  তারিখ শীঘ্রই জানানো হবে
-                </p>
-
-                <p>
-                  <Clock size={17} />
-                  সময় শীঘ্রই জানানো হবে
-                </p>
-
-                <p>
-                  <MapPin size={17} />
-                  অনুষ্ঠানের স্থান
+                  হামিরহাটি, সোনামুখী, বাঁকুড়া
                 </p>
               </div>
 
@@ -433,18 +397,18 @@ export default function Home() {
 
           {/* PHOTO GALLERY */}
           <section className="gallery-section">
+            <p className="divider-flower">
+              ✿
+            </p>
+
             <p className="small-title">
               আমাদের গল্প
             </p>
 
-            <h2>
-              কিছু সুন্দর মুহূর্ত
-            </h2>
-
             <div className="gallery">
               <motion.img
-                src="/images/couple1.jpg"
-                alt="Sougata and Anushree"
+                src="/images/couple2.jpg"
+                alt="সৌগত চ্যাটার্জী ও অনুশ্রী মুখার্জী"
                 initial={{
                   opacity: 0,
                   y: 30,
@@ -462,8 +426,8 @@ export default function Home() {
               />
 
               <motion.img
-                src="/images/couple2.jpg"
-                alt="Sougata and Anushree"
+                src="/images/couple3.jpg"
+                alt="সৌগত চ্যাটার্জী ও অনুশ্রী মুখার্জী"
                 initial={{
                   opacity: 0,
                   y: 30,
@@ -479,54 +443,41 @@ export default function Home() {
                   duration: 0.8,
                 }}
               />
-
-              <motion.img
-                src="/images/couple3.jpg"
-                alt="Sougata and Anushree"
-                initial={{
-                  opacity: 0,
-                  y: 30,
-                }}
-                whileInView={{
-                  opacity: 1,
-                  y: 0,
-                }}
-                viewport={{
-                  once: true,
-                }}
-                transition={{
-                  duration: 1,
-                }}
-              />
             </div>
           </section>
 
           {/* LOCATION SECTION */}
           <section className="location-section">
-            <MapPin size={45} />
-
-            <h2>
-              অনুষ্ঠানের স্থান
-            </h2>
-
-            <h3>
-              আমাদের বিবাহের অনুষ্ঠানস্থল
-            </h3>
-
-            <p>
-              সঠিক লোকেশন দেখতে নিচের
-              Google Maps বাটনে ক্লিক করুন
+            <p className="divider-flower">
+              ✿
             </p>
 
-            <a
-              href="https://maps.app.goo.gl/yBPrAjkD7yLZCWfw9"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="map-button"
-            >
-              <MapPin size={20} />
-              Google Maps এ দেখুন
-            </a>
+            <div className="location-card">
+              <MapPin size={45} />
+
+              <h2>
+                অনুষ্ঠানের স্থান
+              </h2>
+
+              <h3>
+                হামিরহাটি, সোনামুখী, বাঁকুড়া
+              </h3>
+
+              <p>
+                সঠিক লোকেশন দেখতে নিচের
+                Google Maps বাটনে ক্লিক করুন
+              </p>
+
+              <a
+                href="https://maps.app.goo.gl/yBPrAjkD7yLZCWfw9"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="map-button"
+              >
+                <MapPin size={20} />
+                Google Maps এ দেখুন
+              </a>
+            </div>
           </section>
 
           {/* FOOTER */}
@@ -536,12 +487,16 @@ export default function Home() {
               fill="currentColor"
             />
 
+            <p className="divider-flower-light">
+              ✿
+            </p>
+
             <h2>
-              Sougata & Anushree
+              সৌগত চ্যাটার্জী ও অনুশ্রী মুখার্জী
             </h2>
 
             <p>
-              আপনাদের উপস্থিতি আমাদের আনন্দকে
+              তোমার উপস্থিতি আমাদের আনন্দকে
               আরও সুন্দর করে তুলবে
             </p>
 
