@@ -22,7 +22,7 @@ export default function Home() {
     seconds: 0,
   });
 
-  const audioRef = useRef(null);
+  const audioRef = useRef<HTMLAudioElement>(null);
 
   // WEDDING DATE
   const weddingDate = new Date("2027-03-01T00:00:00").getTime();
@@ -68,8 +68,17 @@ export default function Home() {
   }, [weddingDate]);
 
   // ENTER INVITATION
-  const enterInvitation = () => {
+  const enterInvitation = async () => {
     setEntered(true);
+
+    if (audioRef.current) {
+      try {
+        await audioRef.current.play();
+        setMusicPlaying(true);
+      } catch (error) {
+        console.error("Music could not be played:", error);
+      }
+    }
 
     setTimeout(() => {
       document
